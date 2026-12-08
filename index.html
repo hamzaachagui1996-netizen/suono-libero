@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="SUONOLIBERO — La musica, senza confini.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>SUONOLIBERO</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/icon-192.png" alt="" class="brand-icon">
+        <div><strong>SUONO<span>LIBERO</span></strong><small>La musica, senza confini.</small></div>
+      </div>
+      <button class="avatar" aria-label="Profilo">S</button>
+    </header>
+
+    <main>
+      <section id="home" class="page active">
+        <div class="hero">
+          <p class="eyebrow">IL TUO SPAZIO MUSICALE</p>
+          <h1>La musica<br><span>è di tutti.</span></h1>
+          <p>Scopri nuovi suoni, artisti indipendenti e nuove playlist.</p>
+          <button class="primary" data-go="search">Esplora la musica <b>→</b></button>
+          <div class="hero-glow"></div>
+        </div>
+        <div class="section-head"><h2>Esplora per genere</h2><span>SCOPRI</span></div>
+        <div class="genres">
+          <button class="genre g1" data-genre="Pop">Pop <span>♫</span></button>
+          <button class="genre g2" data-genre="Rap">Rap <span>♬</span></button>
+          <button class="genre g3" data-genre="Elettronica">Elettronica <span>⌁</span></button>
+          <button class="genre g4" data-genre="Rock">Rock <span>♩</span></button>
+        </div>
+        <div class="section-head"><h2>In evidenza</h2><span>IN ARRIVO</span></div>
+        <article class="feature-card">
+          <div class="feature-art">♫</div>
+          <div><b>Nuove voci, nuove storie</b><p>Presto potrai scoprire artisti indipendenti.</p></div>
+        </article>
+        <p class="notice">Questa è la prima versione dimostrativa: il catalogo e la riproduzione musicale saranno attivati dopo aver verificato le licenze dei brani.</p>
+      </section>
+
+      <section id="search" class="page">
+        <p class="eyebrow">TROVA IL TUO PROSSIMO SUONO</p>
+        <h1>Esplora</h1>
+        <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Cerca brani, artisti o generi..."></label>
+        <div class="section-head"><h2>Generi musicali</h2></div>
+        <div class="genres">
+          <button class="genre g1" data-genre="Pop">Pop <span>♫</span></button>
+          <button class="genre g2" data-genre="Rap">Rap <span>♬</span></button>
+          <button class="genre g3" data-genre="Elettronica">Elettronica <span>⌁</span></button>
+          <button class="genre g4" data-genre="Rock">Rock <span>♩</span></button>
+        </div>
+        <div class="section-head"><h2 id="resultsTitle">Per te</h2></div>
+        <div id="searchResults" class="empty-state">Il catalogo musicale arriverà qui. Stiamo preparando una selezione di musica utilizzabile legalmente e anche in un'app con pubblicità.</div>
+      </section>
+
+      <section id="favorites" class="page">
+        <p class="eyebrow">LA TUA RACCOLTA</p><h1>Preferiti</h1>
+        <div class="empty-state">Quando il catalogo sarà attivo, qui potrai salvare i tuoi brani preferiti.</div>
+      </section>
+
+      <section id="premium" class="page">
+        <p class="eyebrow">ASCOLTA SENZA LIMITI</p><h1>SUONOLIBERO <span class="purple">PLUS</span></h1>
+        <div class="premium-card">
+          <div class="crown">♛</div><h2>Più musica. Più libertà.</h2>
+          <p>Stiamo progettando un piano Premium con ascolto senza pubblicità, qualità audio elevata e supporto agli artisti.</p>
+          <div class="price">In arrivo</div>
+          <button class="primary" disabled>Prossimamente</button>
+        </div>
+        <p class="notice">Nessun abbonamento è in vendita in questa versione. Prezzi e funzionalità saranno definiti prima del lancio.</p>
+      </section>
+    </main>
+
+    <div class="player-bar">
+      <div class="mini-art">♫</div><div class="track-meta"><b>SUONOLIBERO</b><small>La tua musica sta arrivando</small></div>
+      <span class="play-disabled">▶</span>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Navigazione principale">
+      <button class="nav-item selected" data-page="home"><span>⌂</span>Home</button>
+      <button class="nav-item" data-page="search"><span>⌕</span>Esplora</button>
+      <button class="nav-item" data-page="favorites"><span>♡</span>Preferiti</button>
+      <button class="nav-item" data-page="premium"><span>♛</span>Plus</button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
